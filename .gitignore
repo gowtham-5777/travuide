@@ -136,7 +136,10 @@ celerybeat.pid
 
 # Environments
 .env
+.env.local
 .envrc
+*.db
+test_*.db
 .venv
 env/
 venv/
